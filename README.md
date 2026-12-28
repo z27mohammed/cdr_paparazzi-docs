@@ -1,6 +1,6 @@
 # Paparazzi: FiveM photographer job for Qbox, QBCore and ESX
 
-> **This is the documentation of Paparazzi 1.1.5, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Paparazzi 1.2.0, a paid script. The script itself is not in this repository.**
 
 **[▶ Take the photo in your browser](https://z27mohammed.github.io/cedar-demos/paparazzi/)**, nothing to install, no account.
 
@@ -12,8 +12,10 @@
 
 Pick up a tip at the gossip desk, find the celebrity before the lead goes cold, and get the shot without getting caught by the bodyguards. Sell clean photos to the desk for money and reputation, or take the scandal shots to an anonymous buyer for double the cash while the police get a tip-off.
 
-**Frameworks:** Qbox · QBCore · ESX (with ox_inventory) · **Languages:** English · Italiano · العربية (full RTL UI)
+**Frameworks:** Qbox · QBCore · ESX (with ox_inventory) · **Languages:** English · Italiano · العربية (full RTL UI) · Deutsch · Français · Español · Português (Brasil) · Türkçe · Polski · Nederlands
 **Requires:** OneSync, ox_lib, oxmysql, ox_inventory or qb-inventory · optional ox_target (falls back to [E] prompts), ps-dispatch / cd_dispatch / qs-dispatch
+
+German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch are new. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
 
 ## Features
 - **Tips board**: 4 live leads that rotate. 12 fictional celebrities in 3 tiers (C/B/A-list); A-list leads unlock with reputation
@@ -30,7 +32,7 @@ Pick up a tip at the gossip desk, find the celebrity before the lead goes cold, 
 ## Install
 1. OneSync must be on (it is on every modern server).
 2. `ensure cdr_paparazzi` after ox_lib, oxmysql and your inventory. SQL tables are created automatically.
-3. Language: `setr ox:locale "en"` (or `it`, `ar`).
+3. Language: `setr ox:locale "en"` (or `it`, `ar`, `de`, `fr`, `es`, `pt-br`, `tr`, `pl`, `nl`).
 4. Items: copy `images/*.png` to `ox_inventory/web/images/` and add to ox_inventory `data/items.lua`:
 ```lua
 ['pap_camera'] = { label = 'Press Camera', weight = 1200, stack = false, close = true },
@@ -69,6 +71,10 @@ Police alerts go through `bridge/client.lua` (ps-dispatch, cd_dispatch, qs-dispa
 The server side starts and passes our self-tests on FiveM for GTAV Enhanced (server build 182) with Qbox. The part that runs on the player's PC has not been tried there yet. Qbox needs ox_inventory 2.48.3 or newer there.
 
 ## Changelog
+- **1.2.0**: Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS). Prices are written the way the language does it: $1.250 in Italian and German.
+  When the server did not answer once, the [E] at the buyer stopped working, and buttons in the gallery stayed grey. The player now gets a message and can try again. A camera that cannot be loaded no longer stays half open, and two quick presses open only one.
+  After `restart ox_target` you can talk to the people again at once. Before, you had to walk 100 m away first.
+  The scroll bar matches the panel.
 - **1.1.5**: FiveM for GTAV Enhanced gives the id of a player who left to the next one who joins. If somebody left in the middle of a sale, that next player could get the money or a crew share, and he could end up as the leader of a crew he never asked for. The script now checks who it is before it pays, and invitations of a player who left are gone.
   A scene goes on when the player who was directing it leaves and the next one gets his id.
   If the licence server never answers a request, the script now stops waiting after 15 seconds and asks again. Before, it waited without end and stayed idle.
