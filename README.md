@@ -1,6 +1,6 @@
 # Paparazzi: FiveM photographer job for Qbox, QBCore and ESX
 
-> **This is the documentation of Paparazzi 1.1.4, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Paparazzi 1.1.5, a paid script. The script itself is not in this repository.**
 
 **[▶ Take the photo in your browser](https://z27mohammed.github.io/cedar-demos/paparazzi/)**, nothing to install, no account.
 
@@ -65,7 +65,13 @@ Police alerts go through `bridge/client.lua` (ps-dispatch, cd_dispatch, qs-dispa
 - `/pap_spotcheck <spotId>`: teleport to a spot to check its coordinates
 - `/pap_desk`: open the desk menu anywhere
 
+## FiveM for GTAV Enhanced
+The server side starts and passes our self-tests on FiveM for GTAV Enhanced (server build 182) with Qbox. The part that runs on the player's PC has not been tried there yet. Qbox needs ox_inventory 2.48.3 or newer there.
+
 ## Changelog
+- **1.1.5**: FiveM for GTAV Enhanced gives the id of a player who left to the next one who joins. If somebody left in the middle of a sale, that next player could get the money or a crew share, and he could end up as the leader of a crew he never asked for. The script now checks who it is before it pays, and invitations of a player who left are gone.
+  A scene goes on when the player who was directing it leaves and the next one gets his id.
+  If the licence server never answers a request, the script now stops waiting after 15 seconds and asks again. Before, it waited without end and stayed idle.
 - **1.1.4**: police alerts in ps-dispatch now show code 10-31 and the description (before: 10-80 and only the title); `qs-dispatch` works.
 - **1.1.3**: photos that are too weak to sell can be deleted from the SD card.
 - **1.1.2**: player names with special characters can no longer load pictures or turn into links in menus, dialogs and notifications.
