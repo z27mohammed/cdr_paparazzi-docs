@@ -1,6 +1,6 @@
 # Paparazzi: FiveM photographer job for Qbox, QBCore and ESX
 
-> **This is the documentation of Paparazzi 1.2.0, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Paparazzi 1.2.1, a paid script. The script itself is not in this repository.**
 
 **[▶ Take the photo in your browser](https://z27mohammed.github.io/cedar-demos/paparazzi/)**, nothing to install, no account.
 
@@ -71,6 +71,7 @@ Police alerts go through `bridge/client.lua` (ps-dispatch, cd_dispatch, qs-dispa
 The server side starts and passes our self-tests on FiveM for GTAV Enhanced (server build 182) with Qbox. The part that runs on the player's PC has not been tried there yet. Qbox needs ox_inventory 2.48.3 or newer there.
 
 ## Changelog
+- **1.2.1**: The licence check finds our server also after it has moved. Please update before 13 January 2027: older versions cannot confirm a key after that. Nothing else has changed, your key and your `config.lua` stay the same.
 - **1.2.0**: Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS). Prices are written the way the language does it: $1.250 in Italian and German.
   When the server did not answer once, the [E] at the buyer stopped working, and buttons in the gallery stayed grey. The player now gets a message and can try again. A camera that cannot be loaded no longer stays half open, and two quick presses open only one.
   After `restart ox_target` you can talk to the people again at once. Before, you had to walk 100 m away first.
@@ -83,7 +84,7 @@ The server side starts and passes our self-tests on FiveM for GTAV Enhanced (ser
 - **1.1.2**: player names with special characters can no longer load pictures or turn into links in menus, dialogs and notifications.
 
 ## Licence key
-The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_paparazzi` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
+The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_paparazzi` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. The script reads the current address of our licence server from a small file on GitHub (`raw.githubusercontent.com`, or `z27mohammed.github.io` if that fails), so GitHub sees the IP address of your game server, but never your key. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
 
 ## Italiano
 Segui una soffiata, trova la celebrità, metti a fuoco e cogli il momento. Poi vendi le foto. Per server FiveM con Qbox, QBCore o ESX. Interfaccia in italiano. **[Provalo nel browser](https://z27mohammed.github.io/cedar-demos/paparazzi/it/)**
