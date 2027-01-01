@@ -10,6 +10,8 @@
 
 **Get it:** [Paparazzi in our shop](https://cedarscripts.gumroad.com/l/cdr-paparazzi), €17.99, one key per server, updates included. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
 
+**[Watch the film on YouTube](https://youtu.be/LdhDZkJegWc)**: the real interface on 3D renders.
+
 Pick up a tip at the gossip desk, find the celebrity before the lead goes cold, and get the shot without getting caught by the bodyguards. Sell clean photos to the desk for money and reputation, or take the scandal shots to an anonymous buyer for double the cash while the police get a tip-off.
 
 **Frameworks:** Qbox · QBCore · ESX (with ox_inventory) · **Languages:** English · Italiano · العربية (full RTL UI) · Deutsch · Français · Español · Português (Brasil) · Türkçe · Polski · Nederlands
